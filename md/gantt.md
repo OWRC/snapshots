@@ -1,35 +1,87 @@
 ---
-title: Database periods of record
-subtitle: Time Series Gantt Charts
+title: Database Periods of Record
+subtitle: Historical Monitoring Networks and Time Series Availability
 author: Oak Ridges Moraine Groundwater Program
 output: html_document
 ---
 
-Gantt charts present the period of record for the variety of long-term monitoring types maintained in the ORMGP database. The charts show the start and end date for each monitoring location. If the line for any given station extends all the way into 2024 on the right side of the chart it indicates that the station is still actively recording data. 
+The following interactive Gantt charts illustrate the temporal extent and 
+availability of long-term environmental monitoring records maintained within 
+the Oak Ridges Moraine Groundwater Program (ORMGP) database. The charts 
+identify the periods of record for individual monitoring locations across 
+three monitoring networks: groundwater, surface water, and climate. Each 
+horizontal line represents a period of available data at a monitoring 
+location, illustrating the duration and continuity of its record. Lines 
+extending to the present indicate monitoring locations with recent data.
 
-It is apparent from the three graphs that climate monitoring was the first monitoring undertaken in Ontario, with the Toronto Station (at the top of the chart) dating back to 1840. It was only in the late 1800s when additional stations outside of Toronto began to track and record climate data. The monitoring of surface water flows began later, in 1860, with flows in the Niagara River being measured since that time. More rigorous stream flow monitoring began in more earnest only in the early 1900s when additional stations were added to the network. The ORMGP database contains some groundwater measurements dating back to the 1950s, however it wasn't until the 1970s and even into the 1980s before regular recording and storage of groundwater levels began.
+### Historical development of monitoring networks
 
-In each of the three graphs, the thickest grey line shows, over time, the cumulative number of stations that were actively collecting data around the ORMGP jurisdiction from all sources. For the climate and the stream flow graphs the cumulative counts by year have been broken down by the agency collecting the data. The number of climate stations monitored by Environment Canada is seen to peak at about 300 climate stations around 1970 before dropping off considerably to approximately 50 active stations in 2024. The graph does show an increase in total climate stations now providing data into the ORMGP program, and that is owed to the incorporation of many monitoring locations that are being actively monitored by some of the partner agencies in the ORMGP (e.g., LSRCA, TRCA, and York Region). The number of surface water stations being monitored over the years through the joint Federal/Provincial HyDat program does not show a similar dramatic reduction in the station count, although there has been a slight reduction in the station count in the mid-2000s. The surface water station count has increased in recent years with CVC, TRCA, and LSRCA contributing data into the ORMGP at additional stream flow monitoring locations. For the groundwater gantt chart, the station count has not been divided by the different agencies collecting data. 
+The charts illustrate the historical development of environmental 
+monitoring across southern Ontario. Climate monitoring has the longest 
+record in the ORMGP database, with observations at the Toronto station 
+dating back to 1840. The climate monitoring network expanded during the 
+late nineteenth century as additional stations were established outside 
+Toronto.
 
-> Note: In each of the graphs, users can hover over a line on the graph to see the name of the station. Users are also able to zoom in on the graph to more clearly see the start and end dates for any particular station. Note that a double click on the chart will zoom out and return the chart to the default setting.
+Surface water monitoring began somewhat later, with records of Niagara 
+River flows dating back to 1860. More systematic streamflow monitoring 
+emerged during the early twentieth century as additional stations were 
+established throughout the region.
 
+Although the ORMGP database contains groundwater level measurements 
+dating back to the 1950s, widespread and systematic groundwater monitoring 
+did not become established until the 1970s and 1980s.
 
+### Evolution of monitoring network coverage
 
-## Groundwater monitoring (manual and logger)
+The thick grey line accompanying each Gantt chart represents the total 
+number of monitoring locations with available data in each year across 
+the broader ORMGP study area. For climate and surface water monitoring, 
+these annual station counts are further differentiated by the agency 
+responsible for data collection.
+
+The number of climate stations operated by Environment Canada peaked 
+at approximately 300 around 1970, declining substantially to approximately 
+50 by 2024. Despite this decline, the overall number of climate monitoring 
+locations represented in the ORMGP database has increased in more recent 
+years through the integration of monitoring records from partner agencies, 
+including the Lake Simcoe Region Conservation Authority (LSRCA), Toronto 
+and Region Conservation Authority (TRCA), and York Region.
+
+The streamflow monitoring network represented by the federal-provincial 
+HYDAT database has remained comparatively stable, with only a modest 
+decline during the mid-2000s. Recent increases in network coverage reflect 
+the incorporation of additional monitoring records from partner agencies, 
+including Credit Valley Conservation (CVC), TRCA, and LSRCA.
+
+The groundwater monitoring chart presents the total number of monitoring 
+locations with available records, including both manual measurements and 
+automated logger observations, without differentiation by monitoring agency.
+
+Collectively, these charts provide insight into the historical evolution, 
+temporal coverage, and availability of environmental monitoring data 
+within the ORMGP database. They also highlight the importance of 
+inter-agency data sharing in maintaining comprehensive regional 
+monitoring records.
+
+> **Interacting with the charts:** Hover over an individual horizontal 
+> line to identify the monitoring location. Zoom in to examine specific 
+> periods of record or gaps in data availability. Double-click anywhere 
+> within the chart to restore its default view.
+
+## Groundwater Level Monitoring (Manual and Automated)
 
 <iframe src="https://golang.oakridgeswater.ca/pages/gantt-gw.html" width="100%" height="800" scrolling="no" allowfullscreen></iframe>
 
 <br>
 
-
-## Hydrological data
+## Surface Water Monitoring
 
 <iframe src="https://golang.oakridgeswater.ca/pages/gantt-sw.html" width="100%" height="800" scrolling="no" allowfullscreen></iframe>
 
 <br>
 
-
-## Meteorological data stations
+## Climate Monitoring
 
 <iframe src="https://golang.oakridgeswater.ca/pages/gantt-met.html" width="100%" height="800" scrolling="no" allowfullscreen></iframe>
 
